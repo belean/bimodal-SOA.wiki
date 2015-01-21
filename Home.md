@@ -1,15 +1,15 @@
 Welcome to the bimodal-SOA wiki!
 
-# Tools used in this demo:
-   Rabbit-MQ
-   Python
-   Python Flask
-   MongoDb
+# Tools used in this demo
+   * Rabbit-MQ
+   * Python
+   * Python Flask
+   * MongoDb
 
-# Components:
-   Part
-   Account
-   Controller
+# Python Components
+   * Part
+   * Account
+   * Controller
 
 # Description:
 This demo will show how the architecture behind bimodal SOA works by realizing a common use-case. The use case is as follows.
